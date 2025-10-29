@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -7,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>React + TS App</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Babel for in-browser JSX & TypeScript transformation -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
   <script type="importmap">
 {
   "imports": {
@@ -19,5 +20,13 @@
 </head>
   <body class="bg-gray-100 dark:bg-gray-900">
     <div id="root"></div>
+    <!-- 
+      The script tag to load your app. 
+      - `type="text/babel"` tells Babel to transpile it.
+      - `data-presets="react,typescript"` tells Babel how to transpile (for JSX and TS).
+      - `data-type="module"` tells Babel to treat it as an ES Module.
+      - `src` points to your main TSX file.
+    -->
+    <script type="text/babel" data-type="module" data-presets="react,typescript" src="index.tsx"></script>
   </body>
 </html>
