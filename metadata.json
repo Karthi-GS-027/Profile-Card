@@ -1,0 +1,5 @@
+{
+  "name": "Profile ID Card",
+  "description": "A visually appealing digital ID card generator that displays a user's profile information, including a photo, contact details, and a unique QR code.",
+  "requestFramePermissions": []
+}
