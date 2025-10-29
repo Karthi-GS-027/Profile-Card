@@ -8,7 +8,9 @@ const App: React.FC = () => {
     id: 'GEM-2024-8432',
     name: 'Alex Doe',
     title: 'Senior Frontend Engineer',
-    avatarUrl: 'https://picsum.photos/seed/alex-doe/400/400',
+    // The avatar now points to your local image.
+    // Make sure you have a file named 'my-photo.png' inside the 'components/img' folder.
+    avatarUrl: './components/img/my-photo.png',
     department: 'Digital Innovation',
     email: 'alex.doe@geminicorp.dev',
     phone: '+1 (555) 123-4567',
